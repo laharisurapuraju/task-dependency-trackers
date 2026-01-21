@@ -1,0 +1,69 @@
+/* ✨ Smooth fade + scale animation for cards */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.card {
+  animation: fadeInUp 0.7s ease-out forwards;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 45px rgba(99, 102, 241, 0.35);
+}
+
+/* 🌈 Button animation (gradient + glow) */
+button {
+  background: linear-gradient(90deg, #6366f1, #22d3ee);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 12px 30px rgba(34, 211, 238, 0.6);
+}
+
+/* 🎯 Task hover animation */
+.task-item {
+  transition: all 0.25s ease;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.task-item:hover {
+  background: linear-gradient(
+    90deg,
+    rgba(99, 102, 241, 0.15),
+    rgba(34, 211, 238, 0.1)
+  );
+  padding-left: 18px;
+}
+
+/* 🟡 Status pulse animation (subtle) */
+@keyframes pulse {
+  0% { opacity: 0.7; }
+  50% { opacity: 1; }
+  100% { opacity: 0.7; }
+}
+
+.status-in_progress {
+  animation: pulse 1.8s infinite;
+}
+
+/* 🖌️ Canvas glow + focus effect */
+canvas {
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+canvas:hover {
+  box-shadow: 0 0 30px rgba(99, 102, 241, 0.6);
+  transform: scale(1.01);
+}
